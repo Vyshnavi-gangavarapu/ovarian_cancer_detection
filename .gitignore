@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+ovarian_model.keras
+static/uploads/
+.env
